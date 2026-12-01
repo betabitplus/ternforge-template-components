@@ -173,7 +173,7 @@ repos:
   # Typos - Fast spell checker (Rust-based)
   # =============================================================================
   - repo: https://github.com/crate-ci/typos
-    rev: 8a48f81b6c64dcfea44b3633223084c4be58ac5f # v1.49.0
+    rev: 530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
     hooks:
       - id: typos
         args: [--config, typos.toml, --force-exclude]
